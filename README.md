@@ -14,6 +14,8 @@ I’m a Computer Science student who loves turning data and ideas into real-worl
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)]
 [![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)]
 
+*…and many more technologies and tools across software development, cloud, data science, and web development.*
+
 ---
 
 ## 🌟 Featured Projects
